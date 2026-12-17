@@ -1,6 +1,6 @@
 # US Job Market Pulse - Latest Readout
 
-_Data refreshed: 2026-12-11 07:25 UTC_
+_Data refreshed: 2026-12-17 19:29 UTC_
 
 - **Labor Market Health Score: 68/100 (Healthy)** as of October 2026, up 13 points from a year earlier.
 - There are **1.09 job openings per unemployed person** (vs 0.94 a year ago). More openings than job seekers.
